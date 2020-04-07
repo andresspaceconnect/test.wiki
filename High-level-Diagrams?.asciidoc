@@ -1,1 +1,1 @@
-A diagram to be added here soon.
+image::testGraph.jpg[testing]
