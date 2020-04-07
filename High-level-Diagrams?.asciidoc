@@ -1,1 +1,1 @@
-image::testGraph.jpg[testing]
+image::https://github.com/andresspaceconnect/test/blob/master/testGraph.jpg[testing]
