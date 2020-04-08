@@ -112,15 +112,19 @@ The following table describes each item in the response.
 | **geoDrawingId** | TODO |
 | **resourceId** | TODO |
 | **name** | TODO |
-| **name** | TODO |
-| **name** | TODO |
-| **name** | TODO |
-| **name** | TODO |
-| **name** | TODO |
-| **name** | TODO |
-| **name** | TODO |
-| **name** | TODO |
-| **name** | TODO |
+| **floorPlan** | TODO |
+| **floorPlanUrl** | TODO |
+| **resources** | TODO |
+| **levelName** | TODO |
+| **locationName** | TODO |
+| **levelId** | TODO |
+| **locationId** | TODO |
+| **bookingMaxLengthTime** | TODO |
+| **availableStartTime** | TODO |
+| **availableEndTime** | TODO |
+| **capacity** | TODO |
+| **roomCalendarType** | TODO |
+| **usingConferenceDevcie** | TODO |
 
 ## Error and status codes
 
@@ -134,37 +138,6 @@ The following table lists the status and error codes related to this request.
 
 ## Usage Example
 
-One of the examples of 
+One of the examples where we use this endpoint is to display the rooms available to be booked from our Outlook Addin 
 
-```html
-<!DOCTYPE html>
-<head>
-<script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
-<script>
-var settings = {
-  "async": true,
-  "crossDomain": true,
-  "url": "https://api.openweathermap.org/surfreport/25&days=1",
-  "method": "GET"
-}
 
-$.ajax(settings).done(function (response) {
-  console.log(response);
-  $("#surfheight").append(response.surfreport.conditions);
-});
-</script>
-</head>
-<body>
-<h2>Surf Height</h2>
-<div id="surfheight"></div>
-</body>
-</html>
-```
-
-In this example, the `ajax` method from jQuery is used because it allows us to load a remote resource asynchronously.
-
-In the request, you submit the authorization through a query string URL. The endpoint limits the days returned to 1 in order to increase the download speed.
-
-For demonstration purposes, the response is assigned to the `response` argument of the `done` method, and then written out to the `surfheight` tag on the page.
-
-We're just getting the surf height, but there's a lot of other data you could choose to display.
