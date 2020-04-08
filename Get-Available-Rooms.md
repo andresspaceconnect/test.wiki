@@ -140,4 +140,4 @@ The following table lists the status and error codes related to this request.
 
 One of the examples where we use this endpoint is to display the rooms available to be booked from our Outlook Addin 
 
-
+![Get Available Rooms](https://spaceconnect-my.sharepoint.com/:i:/r/personal/andres_spaceconnect_co/Documents/SpaceConnect%20-%20Images/GetAvailableRoomsResponse.png?csf=1&web=1&e=RwnCxY)
