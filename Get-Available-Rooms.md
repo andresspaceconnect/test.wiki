@@ -33,7 +33,7 @@ curl -I -X POST
 "https://Idunnowhatstheurlgottaaskjack/api/v2/room/available
 ```
 
-## Sample response (Replace with ours)
+## Sample response
 
 ```json
 [
