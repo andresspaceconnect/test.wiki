@@ -1,28 +1,35 @@
-# surfreport/{beachId}
+# room/available
 
-Returns information about surfing conditions at a specific beach ID, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
+Returns information about available rooms for a specific search criteria.
 
-`{beachId}` refers to the ID for the beach you want to look up. All Beach ID codes are available from our site.
 
 ## Endpoint definition
 
-`surfreport/{beachId}`
+`api/v2/room/available
 
 ## HTTP method
 
-<span class="label label-primary">GET</span>
+<span class="label label-primary">POST</span>
 
 ## Parameters
 
 | Parameter | Description | Data Type |
 |-----------|------|----------|
-| days | *Optional*. The number of days to include in the response. Default is 3. | integer |
-| time | *Optional*. If you include the time, then only the current hour will be returned in the response.| integer. Unix format (ms since 1970) in UTC. |
+| LevelId | *Optional*. The floor Id registered in "Levels" Table . | integer |
+| LocationId | *Optional*. The Location Id registered in "Locations" table| integer|
+| StartTime | *Required*. The time from which we want to search available rooms | dateTime |
+| EndTime | *Required*. The time until which we want to search available rooms | dateTime |
+| Resources | *Optional*. The collection of enum values that represent resources. I.E "LCD TV" | Enum flags|
+| Capacity | *Optional*. The amount of seats a room has been registered with in "Rooms" table | integer |
+| IsThereExternalGuests | *Required*. Specifies whether external guests will be in the meeting | Bool |
+| IsCatering | *Required*. Specifies whether the meeting requires catering | Bool |
+| RoomType | *Optional*. The type of room we want to search for (MeetingRoom or trainingRoom)| Enum |
+| IsOnlyManagedRooms | *Optional*. Asking Jack for clarification | bool |
 
 ## Sample request
 
 ```
-curl -I -X GET
+curl -I -X POST
 "https://api.openweathermap.org/data/2.5/surfreport?zip=95050&appid=fd4698c940c6d1da602a70ac34f0b147&units=imperial&days=2"
 ```
 
@@ -82,11 +89,11 @@ The following table lists the status and error codes related to this request.
 |--------|----------|
 | 200 | Successful response |
 | 400 | Bad request -- one or more of the parameters was rejected. |
-| 4112 | The beach ID was not found in the lookup. |
+| 500 | Internal Error -- A not handled exception thrown from backend |
 
-## Code example
+## Usage Example
 
-The following code samples shows how to use the surfreport endpoint to get the surf height for a specific beach.
+One of the examples of 
 
 ```html
 <!DOCTYPE html>
