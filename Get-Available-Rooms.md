@@ -140,4 +140,4 @@ The following table lists the status and error codes related to this request.
 
 One of the examples where we use this endpoint is to display the rooms available to be booked from our Outlook Addin 
 
-![Get Available Rooms](https://drive.google.com/file/d/1xbbeOoSeLV8fM0Jnj53VF1dC2pmKzlF-/preview)
+![Get Available Rooms](https://imgur.com/a/9Gyiilk)
