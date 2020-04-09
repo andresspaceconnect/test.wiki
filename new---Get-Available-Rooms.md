@@ -16,4 +16,4 @@ Now that we have the visible rooms we call the exchange service to retrieve all 
 
 What is a RoomResourceId? How do we insert that in DB? Explain here_________
 
-Once we have these bookings we only filter only those who are "available" for the requested time frame and return the result.
+Once we have these bookings we filter only those who are "available" for the requested time frame and return the result.
