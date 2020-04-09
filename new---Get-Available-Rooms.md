@@ -1,13 +1,19 @@
-To get all available rooms we need to pass at least a range of datetime values to the endpoint. 
+To get all available rooms we need to pass at least a range of start and end time values to the endpoint. 
 
-we call a method "getVisibleRooms"
+We get the account Id using the claims of the token passed in the request using System.Security.Principal library.
 
-Get visible Rooms > 
+What is an "Account" ? How do we insert in the DB ?  Explain here______________
 
-This method retrieves the account Id using the claims of the token passed in the request using System.Security.Principal library.
+With the "Account Id" we call our Database to retrieve the locations associated to this account.
 
-With the "Account Id" we call our Database to retrieve the locations that match that account (customers).
+We then call our Database again to retrieve the Rooms that contain levels that contain these previous locations.
 
-We also retrieve from our Database the Rooms that contain levels that contain these previous locations.
+Now, we retrieve the exchange service.
 
-Now that we have the visible rooms we call the exchange service to retrieve all the booking that were made during the range of time specified and where the 
+How do we retrieve the exchange service? Explain logic here____
+
+Now that we have the visible rooms we call the exchange service to retrieve all the booking that were made from the start time specified until 24 hours later and where the RoomResourceIds match.
+
+What is a RoomResourceId? How do we insert that in DB? Explain here_________
+
+Once we have these bookings we only filter only those who are "available" for the requested time frame and return the result.
