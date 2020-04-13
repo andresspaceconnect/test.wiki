@@ -20,6 +20,13 @@ When calling api/booking/myDeskBookings we only need to specify a date. Example;
 
 The table "DeskBookings" has an association to Account by "AccountId" property which we can find in the token claims. So, we use that and the date to filter the desk bookings that have these statuses; Booked, CheckedIn, UnknownResponse and Tentative. 
 
+### Book a Desk
+
+We have to pass deskId, which we get from available desks method. It also has the same validations, if it has access to organization and that the deskId is not already booked.
+
+This is saved in "Bookings" table and a confirmation email is sent to the user.
+
+
 
 
 
