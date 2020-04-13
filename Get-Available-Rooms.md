@@ -2,7 +2,9 @@ To get all available rooms we need to pass at least a range of start and end tim
 
 We get the account Id using the claims of the token passed in the request using System.Security.Principal library.
 
-What is an "Account" ? How do we insert in the DB ?  Explain here______________
+An "Account" is what links a user to an organization, example; andres@spaceconnet.co
+
+At what point do we store account information in our DB? Explain here______________
 
 With the "Account Id" we call our Database to retrieve the locations associated to this account.
 
