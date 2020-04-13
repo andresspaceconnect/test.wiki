@@ -8,9 +8,9 @@ First, we check the "BelongsToCompanies" table with the AccountId from the token
  
 Then, we check "Locations" table to see if it has the locationId passed in the request and if it contains at least one of the organizations retrieved in previous step. 
 
-If a levelId was passed, we also check "Levels" table for that id that at least one of the Location.Organization associated to that Id matches. 
+If a levelId was passed, we also check "Levels" table for that id. And, that at least one of the Location.Organization associated to that Id matches. 
 
-If previous validation passes then we go to "Desks" table including "level" and find those that match the parameters specified. 
+If previous validation passes then we go to "Desks" table including "level" and find them with the parameters requested.
 
 For each item of this list, we do one more verification to check if it hasn't been booked ('Booked' or 'CheckedIn') And we group the response by level.
 
