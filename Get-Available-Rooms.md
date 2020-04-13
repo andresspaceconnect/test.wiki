@@ -12,7 +12,7 @@ We then call our Database again to retrieve the Rooms that contain levels that c
 
 Now, we retrieve the exchange service.
 
- [How to retrieve the Exchange Service (MES)](https://github.com/andresspaceconnect/test/wiki/Retrieve-Exchange-Service)
+ [How to retrieve the Exchange Service (EWS)](https://github.com/andresspaceconnect/test/wiki/Retrieve-Exchange-Service)
 
 Now that we have the visible rooms we call the exchange service to retrieve all the booking that were made from the start time specified until 24 hours later and where the RoomResourceIds match.
 
